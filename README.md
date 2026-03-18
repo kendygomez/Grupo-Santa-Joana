@@ -1,31 +1,10 @@
 # Grupo Santa Joana
 
-Projeto React/Vite com:
+Projeto React/Vite refinado para publicação.
 
-- Dashboard
-- Meu Dia
-- Projetos
-- Tarefas
-- Timeline
-- Gestão de Riscos
-- Reuniões
-- Relatórios de Tempo
-
-## Rodar localmente
+## Rodar
 
 ```bash
 npm install
 npm run dev
 ```
-
-## Build
-
-```bash
-npm run build
-```
-
-## Observação
-
-A logo deve estar em:
-
-`public/logo-gsj.png`
